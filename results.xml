@@ -1,0 +1,20 @@
+<testsuites id="" name="" tests="3" failures="0" skipped="0" errors="0" time="17.368655">
+<testsuite name="checkboxes\checkboxes.spec.ts" timestamp="2026-04-12T14:05:36.209Z" hostname="chromium" tests="2" failures="0" skipped="0" time="21.944" errors="0">
+<testcase name="Checkboxes Page › Validate checking first checkbox" classname="checkboxes\checkboxes.spec.ts" time="12.205">
+</testcase>
+<testcase name="Checkboxes Page › Validate unchecking checkbox" classname="checkboxes\checkboxes.spec.ts" time="9.739">
+<properties>
+<property name="issue" value="jira-123">
+</property>
+</properties>
+</testcase>
+</testsuite>
+<testsuite name="main\main.spec.ts" timestamp="2026-04-12T14:05:36.209Z" hostname="chromium" tests="1" failures="0" skipped="0" time="11.447" errors="0">
+<testcase name="Main Module › Validate checkboxes link" classname="main\main.spec.ts" time="11.447">
+<system-out>
+<![CDATA[Checkboxes link is visible
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
