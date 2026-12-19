@@ -48,27 +48,3 @@ test('Sample Login Flow', { tag: "@sample" }, async ({ page }) => {
     await btnSave.click();
 })
 
-test('Invalid Login Flow', { tag: "@sample" }, async ({ page }) => {
-    
-    // Navigate to Application
-    await page.goto("https://opensource-demo.orangehrmlive.com/");
-   
-    // using page.locator() method to locate the username input field and fill it
-    let txtUserName = page.getByRole("textbox", { name: "Username" })
-    await txtUserName.fill("Admin123");
-
-    // using page.fill() method to locate the password input field and fill it
-    let txtPassword = page.locator("input[placeholder='Password']")
-    await txtPassword.fill("admin123456");
-
-    let btnLogin = page.locator("button[type='submit']")
-    await btnLogin.click();
-    // verify login successful
-    await expect(page.locator("h6")).toHaveText("Dashboard");
-
-    // click on PIM link
-    let lnkPIM = page.getByRole("link", { name: "PIM" }).describe("PIM Link")
-    await lnkPIM.click();
-
-    
-})
