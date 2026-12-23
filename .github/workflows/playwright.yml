@@ -2,7 +2,9 @@ name: Playwright Automation Tests
 
 on:
  push:
-    branches: [ main ]
+    branches:
+     - main
+     - 'feature/**'
 
  pull_request:
     branches: [ main ]
@@ -10,26 +12,20 @@ on:
 jobs:
   playwright-tests:
     runs-on: ubuntu-latest
+    container:
+      image: mcr.microsoft.com/playwright:v1.66.0-noble
     
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
         
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-          
+                
       - name: Install Dependencies
         run: npm ci
 
-      - name: Install Playwright Browsers
-        run: npx playwright install --with-deps
 
       - name: Run Playwright Tests
         run: npx playwright test
-
 
       - name: Upload Playwright Report
         if: always()
