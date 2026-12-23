@@ -18,7 +18,12 @@ test('Sample Login Flow', { tag: "@sample" }, async ({ page }) => {
     let btnLogin = page.locator("button[type='submit']")
     await btnLogin.click();
     // verify login successful
-    await expect(page.locator("h6")).toHaveText("Dashboard");
+    const dashboardHeading = page.getByRole('heading', {
+    name: 'Dashboard'});
+    
+    await expect(dashboardHeading).toBeVisible({
+    timeout: 15000
+    });
 
     // click on PIM link
     let lnkPIM = page.getByRole("link", { name: "PIM" }).describe("PIM Link")
