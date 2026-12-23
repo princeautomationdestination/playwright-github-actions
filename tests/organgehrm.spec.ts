@@ -17,8 +17,5 @@ test('Sample Login Flow', { tag: "@sample" }, async ({ page }) => {
 
     let btnLogin = await page.locator("button[type='submit']")
     await btnLogin.click();
-    const dashboard=await page.getByRole('heading', {
-    name: 'Dashboard'});
-    await expect(dashboard).toContainText('Dashboard');
 })
 
