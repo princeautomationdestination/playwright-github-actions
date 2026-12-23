@@ -23,27 +23,6 @@ jobs:
       - name: Install Dependencies
         run: npm ci
 
-      - name: Environment details
-        run: |
-          node --version
-          npm --version
-          npx playwright --version
-          echo "PLAYWRIGHT_BROWSERS_PATH=$PLAYWRIGHT_BROWSERS_PATH"
-          ls -lah /ms-playwright/
-          ls -lah /ms-playwright/chromium_headless_shell-1260/
-
-      - name: Install Playwright Browsers
-        run: npx playwright install --with-deps
-        
-      - name: Environment details
-        run: |
-          node --version
-          npm --version
-          npx playwright --version
-          echo "PLAYWRIGHT_BROWSERS_PATH=$PLAYWRIGHT_BROWSERS_PATH"
-          ls -lah /ms-playwright/
-          ls -lah /ms-playwright/chromium_headless_shell-1260/
-
       - name: Run Playwright Tests
         run: npx playwright test
 
