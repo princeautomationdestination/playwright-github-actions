@@ -47,6 +47,16 @@ export default defineConfig({
       use: { ...devices['Desktop Chrome']}
       // dependencies: ['set up']
     },
+    {
+      name: 'firefox',
+      use: { ...devices['Desktop Firefox'] }
+      // dependencies: ['set up']
+    },
+    {
+      name: 'webkit',
+      use: { ...devices['Desktop Safari'] }
+      // dependencies: ['set up']
+    }
     // {
     //   name: 'Microsoft Edge',
     //   use: { ...devices['Desktop Edge'], channel: 'msedge' },
